@@ -43,6 +43,9 @@
     "wrangler": "^4.173.1"
   },
   "overrides": {
+    "@svgr/webpack": {
+      "css-what": "^8.1.0"
+    },
     "next-export-optimize-images": {
       "sharp": "^0.35.5"
     }
