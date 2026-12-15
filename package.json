@@ -28,7 +28,7 @@
     "@types/node": "^22.20.8",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "beasties": "^0.5.5",
+    "beasties": "^0.5.7",
     "concurrently": "^10.1.0",
     "eslint": "^10",
     "eslint-config-next": "^16.5.1",
