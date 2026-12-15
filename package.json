@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@next/mdx": "^16.5.1",
-    "next": "^16.5.1",
+    "next": "^16.5.2",
     "next-export-optimize-images": "npm:@elliott-w/next-export-optimize-images@^4.8.1",
     "typescript": "^6.0.3"
   },
